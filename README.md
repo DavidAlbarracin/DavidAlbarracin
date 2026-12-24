@@ -1,20 +1,14 @@
-# Hey, I'm David Albarracin
+# David Albarracin
 
-### Data & AI Engineering · Computer Engineering Student
+Computer Engineering student at UCN (Colombia) · Building web apps and moving toward Data & AI Engineering
 
-I am David, a scholarship Computer Engineering student at UCN based in Colombia, focused on **Data Engineering** and **Artificial Intelligence**. I draw on my backend and web development background to take ideas from raw data architecture to working products.
+## About
 
-I like understanding systems from the ground up: I run Linux (Pop!_OS) daily, experiment with local AI models, and have earned 120+ certifications across data, engineering, AI, and finance.
+I am a scholarship Computer Engineering student at UCN in Colombia. Most of what I have built so far is web and local-first software with TypeScript, React, Next.js, Astro, and SQLite. Right now, I am shifting my focus toward Data Engineering and AI Engineering, working daily on Linux (Pop!_OS) and experimenting with local models using Ollama.
 
-**Core Focus:**
-
-- **Data Engineering:** Designing reliable relational databases, pipelines, and analytical backends using Python, SQL, and PostgreSQL, alongside modern data tooling (Pandas, NumPy, dbt, Airflow, Spark, Kafka, Snowflake).
-- **AI Engineering:** Building APIs and practical workflows with FastAPI, PyTorch, Hugging Face, and local LLMs via Ollama.
-- **Infrastructure & Systems:** Working in reproducible environments with Linux, Docker, Git, Redis, AWS, Google Cloud, and Terraform.
-- **Web Foundation:** Shipping fast, maintainable interfaces with Astro, Next.js, React, TypeScript, and Tailwind CSS when data and AI need a clean product layer.
-
-When I am not coding, I sharpen my thinking with chess, Rubik's cubes, and reading on engineering, finance, and economics, usually with a good cup of coffee.
-
+- Building practical web and local-first tools (`finanzas-personales`, `MetaFlow`, `davidalbarracin.com`) and cross-platform apps (`healthconnect`)
+- Learning data pipelines, modeling, and applied AI engineering
+- Testing and running local LLMs with Ollama on Pop!_OS
 
 ---
 
